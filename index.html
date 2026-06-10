@@ -1,0 +1,103 @@
+<!-- Complete Portfolio with Login + Home in One HTML File -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitin Tripathi | Full Stack Developer</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Login Section -->
+  <section id="login" class="login-container">
+    <h2>Login to Continue</h2>
+    <form id="loginForm">
+      <input type="email" id="email" placeholder="Enter Email" required />
+      <input type="text" id="phone" placeholder="Enter Phone Number" required />
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <!-- Main Portfolio Content (Initially Hidden) -->
+  <div id="portfolio" style="display:none;">
+    <!-- Header -->
+    <header>
+      <nav>
+        <h1>Nitin Tripathi</h1>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+      <img src="c:\Users\DELL\OneDrive\Pictures\Meri pic\meripic3.jpeg" alt="Nitin Tripathi" class="profile-pic">
+      <h2>Hello, I'm Nitin Tripathi</h2>
+      <p>Java Full Stack Developer | Android App Developer </p>
+      <a href="c:\Users\DELL\OneDrive\Desktop\Nitin Resumes\Resume\Nitin_Tripathi_doc.pdf" download class="btn">Download Resume</a>
+      <div class="social-links">
+        <a href="https://github.com/dashboard" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/nitin-tripathi-507663321/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="nitintripathi643@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="content">
+      <h2>About Me</h2>
+      <div class="profile-box">
+        <img src= "c:\Users\DELL\OneDrive\Pictures\Meri pic\meri pic.jpeg" alt="Nitin Tripathi" class="profile-pic">
+        <p>I am a Java Full Stack Developer experienced with Java(core/advance), MySQL, Jdbc, Mavan,REST APIs,Spring,Spring Boot, HTML, CSS, JavaScript,Bootstrap and React. I love building clean, functional, and scalable applications with a user-first mindset.</p>
+    <br><p>I'm Android App Developer(Learing)</p>  
+    </div>
+      <ul>
+        <li>BCAin Computer Science</li>
+        <li>2+ Real-time Projects</li>
+        <li>Quick Learner & Team Player</li>
+        <li>Problem Solving & Android App Developer</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="content">
+      <h2>My Projects</h2>
+      <ul>
+        <li><strong>Airline Management System:</strong> Java , MySQL, Jdbc, Mavan, Spring etc.</li>
+        <li><strong>Ticket Booking App:</strong> Android (Java), SQLite</li>
+        <!-- <li><strong>ZIDIOConnect:</strong> Spring Boot + React</li> -->
+      </ul>
+       alt="Project Demo" class="profile-pic">
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="content">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Apply / Send</button>
+      </form>
+      <div class="contact-info">
+        <p><strong>Email:</strong> nitintripathi643@gmail.com</p>
+        <p><strong>Phone:</strong> +91-9670098308</p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/dashboard" target="_blank">yourgithub</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nitin-tripathi-507663321/" target="_blank">yourlinkedin</a></p>
+      </div>
+      <img src="c:\Users\user\Pictures\me\pic5.png" alt="Nitin Tripathi" class="profile-pic">
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Nitin Tripathi. All rights reserved.</p>
+    </footer>
+  </div>
+
+ <script src="index.js"></script>
+
+ 
+</body>
+</html>

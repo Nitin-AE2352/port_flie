@@ -1,0 +1,261 @@
+/* style.css - Beautiful, Colorful & Responsive Portfolio Layout */
+
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  color: #222;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header Navigation */
+header {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  padding: 20px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #bbfce3, #f800ec);
+  text-align: center;
+  padding: 80px 20px;
+  color: #222;
+}
+
+.hero .profile-pic {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero .btn {
+  background: #0072ff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.hero .btn:hover {
+  background: #005ecb;
+}
+
+.social-links {
+  margin-top: 20px;
+}
+
+.social-links a {
+  margin: 0 10px;
+  color: #333;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: #0072ff;
+  text-decoration: underline;
+}
+
+/* Content Sections */
+.content {
+  background: skyblue;
+  padding: 50px 20px;
+  margin: 30px auto;
+  max-width: 1100px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(163, 40, 18, 0.014);
+}
+
+.content h2 {
+  color: #0072ff;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+.content ul {
+  list-style: square;
+  padding-left: 30px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.profile-box {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-box img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #0072ff;
+}
+
+.profile-box p {
+  max-width: 800px;
+  margin: auto;
+  color: #444;
+}
+
+/* Contact Section */
+form {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background: #28a745;
+  color: white;
+  padding: 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #218838;
+}
+
+.contact-info p {
+  text-align: center;
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.contact-info a {
+  color: #0072ff;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Login Section */
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  background:linear-gradient(rgb(255, 192, 224),green,yellow);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-container button {
+  padding: 12px 24px;
+  background: #0072ff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: #005ecb;
+}
+
+/* Footer */
+footer {
+  background: darkslategray;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  border-top: 4px solid #00b894;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hero h2 {
+    font-size: 28px;
+  }
+  .content {
+    padding: 30px 15px;
+  }
+}
